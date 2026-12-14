@@ -1,0 +1,26 @@
+# Runtime outputs and Sandboxie box storage
+logs/
+boxes/
+staging/
+
+# Downloaded Sysinternals tools & temp extraction
+tools/Procmon.exe
+tools/Procmon64.exe
+tools/ProcessMonitor.zip
+tools/_procmon_tmp/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Captured traces and generated session files
+*.pml
+*.csv
+*.pmc
+*.wsb
+*.log
+*.tmp
+*.bak*
+run-config.json
+sandbox_pids.txt
+sandboxie_file_diff.txt
